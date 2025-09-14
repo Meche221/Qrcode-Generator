@@ -7,6 +7,20 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <div class="container">
+        <p>Enter ypu text or URL</p>
+        <input id="qrText" type="text" placeholder="Text or URL">
+
+        <div id="imgBox">
+            <img id="qrImg" src="" alt="">
+        </div>
+        <p id="errorMsg"></p>
+
+        <button onclick="generateQR()">Generate Qrcode</button>
+
+    </div>
+
     <script src="index.js"></script>
 </body>
 </html>
